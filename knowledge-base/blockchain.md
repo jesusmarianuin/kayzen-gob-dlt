@@ -152,6 +152,24 @@ Es crucial entender que el término DLT se refiere a un libro mayor distribuido,
 
 El grado de descentralización depende de cómo se alcanza el estado común de la red y de cuánto se subordina a una entidad central. Si lo fija un coordinador central, no hay descentralización, aunque los datos estén replicados en muchos nodos. Si los nodos lo acuerdan entre pares mediante un protocolo de consenso, hay cierto grado de descentralización, acotado a los participantes admitidos cuando la red es permisionada. Y si además cualquiera puede unirse sin permiso ni confianza previa (permissionless y trustless), la red es plenamente descentralizada.
 
+## Desafíos de la descentralización
+
+Prescindir de una autoridad central elimina el punto único de fallo, pero también traslada a la red tareas que antes asumía esa autoridad. Los desafíos más habituales son:
+
+- Actualizar la red es lento. Nadie despliega la nueva versión en todos los nodos: cada operador actualiza su software por su cuenta, y un cambio de protocolo exige que todos lo hayan hecho antes de un bloque o una fecha concretos, como veremos en [forks de la cadena y forks del protocolo](#forks-de-la-cadena-y-forks-del-protocolo).
+- Corregir una vulnerabilidad también lo es. Un fallo en el cliente de los nodos no se parchea de forma centralizada, y sigue siendo explotable mientras los nodos no actualicen. En un contrato inteligente es aún más difícil, porque su código no se puede modificar una vez desplegado, salvo que se haya diseñado para ello.
+- La gobernanza es más compleja. Las decisiones requieren el acuerdo de participantes con intereses distintos, y un desacuerdo grave puede acabar dividiendo la red en dos.
+- El rendimiento es menor. Cada nodo valida y replica todas las transacciones y el consenso entre pares añade latencia, así que la red procesa muchas menos transacciones por segundo que un sistema centralizado, como explica [el trilema de la blockchain](#el-trilema-de-la-blockchain).
+- La descentralización se puede erosionar en la práctica. Si pocos actores concentran los nodos, el stake o el poder de minado, o si muchos nodos dependen del mismo proveedor cloud o del mismo cliente de software, la red pierde parte de las garantías que promete.
+- La red queda expuesta a ataques que aprovechan la ausencia de control central:
+  - Sybil: un atacante crea muchas identidades falsas para ganar peso en la red.
+  - Eclipse: un atacante rodea a un nodo con nodos maliciosos y controla toda la información que recibe y envía.
+  - Erebus: logra el mismo aislamiento que Eclipse desde la infraestructura de red, manipulando las rutas del tráfico antes de que llegue a la capa P2P.
+  - Ataque del 51 %: quien controla la mayoría del poder de cómputo o del stake puede reescribir bloques recientes o censurar transacciones.
+- No hay un responsable único ante un incidente. Sin una autoridad central, la auditoría, el análisis forense o la aplicación de una normativa son más complicados.
+
+Estos problemas y el resto de ataques se explican con más detalle en [desafíos y vulnerabilidades en redes P2P](base-architecture/p2p/02-challenges-and-vulnerabilities.md).
+
 ## Tipos de blockchain según autorización
 
 Las blockchains se pueden clasificar según el modelo de acceso y permisos que implementan, determinando quién puede participar en el consenso y acceder a los datos:
@@ -176,21 +194,26 @@ Combina una parte privada y una parte pública. Parte de los datos se mantiene e
 
 La participación está permitida a nodos verificados y aprobados; es una red que puede ser pública o privada que se abre a más participantes bajo unas condiciones. Además define roles o permisos específicos, por ejemplo, unos nodos pueden leer solamente y otros escribir o mas típicamente es pública porque cualquiera puede consultar pero permisionada para participar como nodo.
 
-## Forks y evolución de la blockchain
+## Forks de la cadena y forks del protocolo
 
-Durante la operación de una blockchain, pueden surgir situaciones donde la cadena se bifurca, creando caminos alternativos. Comprender estos escenarios es fundamental para entender la evolución y gobernanza de redes blockchain.
+La palabra fork (bifurcación) se usa para dos situaciones distintas que conviene no confundir: la bifurcación de la cadena, que surge del propio funcionamiento del consenso, y la bifurcación del protocolo, que es la forma de cambiar las reglas de la red.
 
-**Fork nativo:**
+### Fork de la cadena
 
-Ocurre temporalmente cuando dos nodos encuentran bloques válidos casi simultáneamente (como en PoW), creando dos versiones competidoras de la cadena. La mayoría de los nodos eventualmente convergen hacia una de las cadenas siguiendo las reglas del protocolo de consenso, típicamente la cadena más larga o la que representa más trabajo acumulado, quedando la cadena del **fork huérfano**.  (orphaned chain) abandonada.
+Ocurre cuando dos validadores o mineros producen a la vez un bloque válido sobre el mismo bloque anterior, y parte de la red recibe primero uno y parte el otro. Durante un tiempo conviven dos versiones de la cadena con las mismas reglas, hasta que la [regla de la cadena canónica](#regla-de-la-cadena-canónica) hace que todos los nodos converjan en una. Los bloques de la rama descartada quedan huérfanos (orphaned blocks) y sus transacciones vuelven al mempool para incluirse en un bloque posterior.
 
-**Soft fork:**
+Por eso en Bitcoin se suelen esperar unas seis confirmaciones antes de dar un pago por definitivo: la probabilidad de que un bloque quede huérfano baja con cada bloque que se añade encima, pero nunca llega a cero. Ethereum añade la finalización (finality) de Casper FFG: cuando dos tercios del stake confirman un checkpoint, unos 13 minutos después, los bloques anteriores ya no se pueden revertir sin que se penalice al menos un tercio del stake. En protocolos con finalidad inmediata, como QBFT, este tipo de fork no se produce.
 
-Una actualización del protocolo que es retrocompatible. Los nodos que no actualicen su software pueden seguir validando transacciones, aunque no podrán aprovechar las nuevas características. Un ejemplo significativo es [SegWit (Segregated Witness)](https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki) en Bitcoin, que optimizó el uso del espacio en bloques sin requerir que todos los nodos actualizaran simultáneamente.
+### Fork del protocolo
 
-**Hard fork:**
+Es un cambio en las reglas que ejecutan los nodos y, por tanto, la forma de publicar nuevas versiones de la red. Como no hay un operador que despliegue la actualización, se anuncia con antelación y se activa en un bloque o una fecha concretos, para los que cada operador debe haber actualizado su software. Según cómo afecte a los nodos que no actualizan, puede ser:
 
-Representa un cambio significativo en las reglas del protocolo que rompe la compatibilidad con versiones anteriores. Los nodos deben actualizar su software para continuar participando en la red actualizada. Si parte de la comunidad no acepta los cambios, puede resultar en dos blockchains separadas que comparten historia hasta el punto de bifurcación. Ejemplos notables son [Bitcoin Cash](https://bitcoincash.org/) (fork de Bitcoin) y [Ethereum Classic](https://ethereumclassic.org/) (fork de Ethereum tras el incidente de The DAO).
+- Soft fork: el cambio es retrocompatible porque restringe las reglas, de modo que los bloques nuevos siguen siendo válidos para los nodos antiguos. Estos siguen funcionando, aunque no aprovechan las nuevas funcionalidades. Bitcoin prefiere esta vía, como hizo con [SegWit (Segregated Witness)](https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki), que optimizó el uso del espacio en bloques sin requerir que todos los nodos actualizaran a la vez.
+- Hard fork: el cambio rompe la compatibilidad y los nodos que no actualizan rechazan los bloques nuevos. Si toda la red actualiza, la versión antigua simplemente se abandona; si parte de la comunidad rechaza el cambio, quedan dos blockchains separadas que comparten historia hasta el punto de bifurcación, como [Bitcoin Cash](https://bitcoincash.org/) respecto a Bitcoin o [Ethereum Classic](https://ethereumclassic.org/) respecto a Ethereum tras el incidente de The DAO.
+
+Ethereum, en cambio, evoluciona casi siempre mediante hard forks planificados, que llama actualizaciones de red (network upgrades). Cada una agrupa varias EIP que modifican el protocolo y se activa en la fecha que acuerdan los equipos de los clientes, como Dencun en 2024, que introdujo los blobs para abaratar los rollups, o Pectra en 2025. Al estar coordinadas y aceptadas por toda la red, no generan una cadena paralela. El [historial de forks de Ethereum](https://ethereum.org/ethereum-forks/) recoge todas.
+
+En una red permisionada, como una red Hyperledger Besu entre administraciones, el mecanismo técnico es el mismo, pero el cambio lo aprueban y coordinan las organizaciones según el [modelo de gobernanza](#gobernanza-de-la-red) acordado.
 
 ## Regla de la cadena canónica
 
@@ -215,6 +238,16 @@ Una misma blockchain puede usarse de muchas formas, y solo se habla de settlemen
 * [Project Orchid Blueprint, de la Autoridad Monetaria de Singapur](https://www.mas.gov.sg/-/media/mas-media-library/development/fintech/project-orchid/orchid-blueprint-final.pdf)
 * [Informe final del DLT Innovation Challenge 2025, del Banco de Inglaterra](https://www.bankofengland.co.uk/research/fintech/dlt-innovation-challenge-2025)
 
+## El trilema de la blockchain
+
+El trilema, popularizado por Vitalik Buterin, sostiene que una blockchain no puede maximizar a la vez descentralización, seguridad y escalabilidad. Al reforzar dos de ellas, la tercera se resiente:
+
+- Descentralizada y segura, pero poco escalable. Miles de nodos independientes validan cada transacción, lo que hace la red muy difícil de atacar pero limita su rendimiento. Es el caso de Bitcoin o de la capa 1 de Ethereum.
+- Escalable y segura, pero poco descentralizada. Un grupo reducido de validadores con equipos potentes alcanza un rendimiento alto, pero el control se concentra en pocos actores. Es el enfoque de las redes DPoS y de muchas redes permisionadas.
+- Descentralizada y escalable, pero poco segura. Si la carga se reparte dividiendo la red en grupos de nodos que solo validan una parte de las transacciones, cada grupo es pequeño y resulta más fácil de atacar. Ocurre lo mismo en redes con muchos nodos pero poco poder de cómputo o stake total.
+
+Ethereum no intenta resolverlo en una sola capa. Mantiene la capa 1 descentralizada y segura y lleva la escalabilidad a los rollups, que ejecutan las transacciones en capa 2 y heredan la seguridad de la capa 1. Vitalik Buterin ha llegado a afirmar que, con esta arquitectura, el muestreo de disponibilidad de datos (PeerDAS, activo desde la actualización Fusaka) y la verificación de bloques mediante pruebas de conocimiento cero, Ethereum resuelve el trilema.
+
 ## Escalabilidad y sidechains
 
 A medida que las blockchains principales enfrentan limitaciones de escalabilidad, han surgido diversas soluciones para procesar más transacciones sin comprometer la descentralización o seguridad.
@@ -235,7 +268,7 @@ Un [ZK-rollup](https://ethereum.org/developers/docs/scaling/zk-rollups/) ejecuta
 
 Particiona la blockchain en múltiples fragmentos (shards) que procesan transacciones en paralelo. Cada shard mantiene un subconjunto del estado global, y los validadores rotan entre shards para garantizar seguridad. Ethereum está implementando sharding como parte de su roadmap de escalabilidad, coordinado por la Beacon Chain.
 
-Estas soluciones representan diferentes compromisos en el trilema blockchain de escalabilidad, seguridad y descentralización, buscando optimizar el rendimiento sin sacrificar las propiedades fundamentales que hacen valiosa la tecnología blockchain.
+Estas soluciones representan diferentes compromisos en el [trilema de la blockchain](#el-trilema-de-la-blockchain), buscando optimizar el rendimiento sin sacrificar las propiedades fundamentales que hacen valiosa la tecnología blockchain.
 
 ## QBFT (Quorum Byzantine Fault Tolerant)
 
