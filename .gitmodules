@@ -181,3 +181,9 @@
 [submodule "knowledge-base/concept-topics/cryptoeconomics/TokenEngineeringCommunity/website"]
 	path = knowledge-base/concept-topics/cryptoeconomics/TokenEngineeringCommunity/website
 	url = https://github.com/TokenEngineeringCommunity/website.git
+[submodule "knowledge-base/concept-topics/cryptoeconomics/Token-Economy-Book/2ndEdition-Spanish.wiki"]
+	path = knowledge-base/concept-topics/cryptoeconomics/Token-Economy-Book/2ndEdition-Spanish.wiki
+	url = https://github.com/Token-Economy-Book/2ndEdition-Spanish.wiki.git
+[submodule "knowledge-base/concept-topics/cryptoeconomics/TokenEngineeringCommunity/MVP-Workshop"]
+	path = knowledge-base/concept-topics/cryptoeconomics/TokenEngineeringCommunity/MVP-Workshop
+	url = https://github.com/TokenEngineeringCommunity/MVP-Workshop.git
