@@ -148,3 +148,36 @@
 [submodule "knowledge-base/ethereum/tor-js"]
 	path = knowledge-base/ethereum/tor-js
 	url = https://github.com/ethereum/tor-js.git
+[submodule "knowledge-base/cryptoeconomics/website"]
+	path = knowledge-base/cryptoeconomics/website
+	url = https://github.com/TokenEngineeringCommunity/website.git
+[submodule "knowledge-base/cryptoeconomics/TokenEngineeringCommunity/website"]
+	path = knowledge-base/cryptoeconomics/TokenEngineeringCommunity/website
+	url = https://github.com/TokenEngineeringCommunity/website.git
+[submodule "knowledge-base/cryptoeconomics/TokenEngineeringCommunity/MVP-Workshop"]
+	path = knowledge-base/cryptoeconomics/TokenEngineeringCommunity/MVP-Workshop
+	url = https://github.com/TokenEngineeringCommunity/MVP-Workshop.git
+[submodule "knowledge-base/aragon/osx"]
+	path = knowledge-base/aragon/osx
+	url = https://github.com/aragon/osx.git
+[submodule "knowledge-base/aragon/ve-governance"]
+	path = knowledge-base/aragon/ve-governance
+	url = https://github.com/aragon/ve-governance.git
+[submodule "knowledge-base/aragon/app"]
+	path = knowledge-base/aragon/app
+	url = https://github.com/aragon/app.git
+[submodule "knowledge-base/aragon/osx-plugin-template"]
+	path = knowledge-base/aragon/osx-plugin-template
+	url = https://github.com/aragon/osx-plugin-template.git
+[submodule "knowledge-base/aragon/aragon-court"]
+	path = knowledge-base/aragon/aragon-court
+	url = https://github.com/aragon/aragon-court.git
+[submodule "knowledge-base/aragon/protocol-doc"]
+	path = knowledge-base/aragon/protocol-doc
+	url = https://github.com/aragon/protocol-doc.git
+[submodule "knowledge-base/aragon/whitepaper"]
+	path = knowledge-base/aragon/whitepaper
+	url = https://github.com/aragon/whitepaper.git
+[submodule "knowledge-base/concept-topics/cryptoeconomics/TokenEngineeringCommunity/website"]
+	path = knowledge-base/concept-topics/cryptoeconomics/TokenEngineeringCommunity/website
+	url = https://github.com/TokenEngineeringCommunity/website.git
