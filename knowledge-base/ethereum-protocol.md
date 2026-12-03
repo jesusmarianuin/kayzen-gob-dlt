@@ -84,6 +84,8 @@ Para ser validador hay que bloquear un mínimo de 32 ETH. Hasta la actualizació
 
 El rendimiento del staking ronda el 3 % anual y baja a medida que aumenta el ETH bloqueado.
 
+Ese ETH en staking es lo que protege la red: cuanto más valor hay bloqueado, más caro es atacarla. Por eso existe la emisión, para pagar a quienes aportan esa seguridad.
+
 ## La máquina virtual de Ethereum (EVM)
 
 La EVM es el entorno donde se ejecutan los smart contracts de Ethereum. Es el componente de cómputo y el corazón del "ordenador mundial" descentralizado.
@@ -275,7 +277,7 @@ A diferencia de Bitcoin, Ether (ETH) no tiene un suministro máximo fijo. Su pol
 
 Cuando hay mucha actividad en la red, se puede quemar más ETH del que se emite, y entonces el suministro baja. Esto pasó entre 2022 y 2023 y dio lugar a la idea de ultrasound money: un activo que, a diferencia del sound money (como el oro o Bitcoin), no solo es escaso, sino que su suministro se reduce con el uso.
 
-Hoy esa idea no se cumple. Desde 2024 la mayor parte de la actividad se ha ido a las L2, que pagan muy poco a la capa 1. Se quema mucho menos ETH y el suministro vuelve a crecer, aunque menos de un 1 % al año.
+Hoy esa idea no se cumple. Desde 2024 la mayor parte de la actividad se ha ido a las L2, que pagan muy poco a la capa 1. Se quema mucho menos ETH y el suministro vuelve a crecer, aunque menos de un 1 % al año. Puedes seguir la emisión y la quema en tiempo real en [ultrasound.money](https://ultrasound.money/).
 
 El futuro está abierto. Ethereum está ajustando lo que pagan las L2 y quiere escalar también la capa 1, pero que ETH vuelva a ser deflacionario dependerá de cuánta actividad haya en la red.
 
