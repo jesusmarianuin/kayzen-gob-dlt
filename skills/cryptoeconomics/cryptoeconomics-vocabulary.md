@@ -1,2 +1,0 @@
-# Vocabulario de criptoeconomía
-

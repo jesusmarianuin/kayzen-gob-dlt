@@ -161,6 +161,8 @@ Para aplicarla uso [una aplicación de repaso local](learning/spaced-repetition-
 - Tarjeta invertida, para conceptos: la misma idea se pregunta en las dos direcciones, del término a su significado y del significado al término, de modo que no basta con reconocer la respuesta, hay que entenderla.
 - Tarjeta de teclear la respuesta, para términos y vocabulario: siglas, nombres propios o referencias concretas en las que la idea aproximada no basta y hace falta precisión.
 
+Aquí también cometía un error: repasar por áreas completas, todo blockchain, todo Ethereum o toda la criptografía, como si tuviera que dominar cada tema antes de pasar al siguiente. No tiene sentido. Recopilar información no es lo mismo que practicarla, y practicar es hacerlo dentro de una iteración. Así que las tarjetas salen de lo que necesita la iteración en curso: leo los documentos que me interesan, toquen el área que toquen, y me quedo solo con los conceptos que me aportan valor inmediato para seguir avanzando. La única excepción es el bloque de aprendizaje de eIDAS, que mantengo completo porque es un compromiso.
+
 La repetición espaciada no sustituye a la práctica: levantar un nodo o desplegar un contrato sigue siendo la mejor forma de aprender. Pero asegura un mínimo que antes no tenía: que lo que ya he aprendido no se pierda.
 
 ## Un mapa sin rumbo
@@ -173,7 +175,7 @@ Clasificar el interés y definir desde el principio dónde pongo el foco, olvida
 
 Así que haré iteraciones kaizen de 15 días, y todo irá en el [proyecto de GitHub](https://github.com/users/jesusmarianuin/projects/5). Cada iteración sigue el ciclo PDCA:
 
-- `Plan`: en el proyecto defino el objetivo de la iteración, sus tareas y el entregable con el que debe acabar dentro de este repositorio
+- `Plan`: en el proyecto defino el objetivo de la iteración, sus tareas y el entregable con el que debe acabar dentro de este repositorio. También elijo qué conceptos voy a practicar, los que necesita ese objetivo y no un área entera
 - `Do`: ejecuto las tareas y genero el entregable
 - `Check`: al terminar, escribo una retrospectiva kaizen en un comentario del issue
 - `Act`: reviso ROADMAP.md, el mapa general, y arranco la siguiente iteración con un plan nuevo.
