@@ -26,6 +26,19 @@ Por eso, para ser prácticos, va a ser casi imposible describir todos los concep
 
 [//todo: qué es un token y sus tipos básicos, como fungible, no fungible o stablecoin]
 
+Hay que hablar sobre Las denominaciones que se llaman un toquen como activo digital criptomoneda token, sobre todo cuando depende de todo ecosistema como ethereum Un resumen sí, simple, sin mucha tralla 
+Hay que ver un poco que bueno, sobre todo el token sirve. Sirve como elemento de tokenización, que es el es el caso de uso principal Y hay que distinguirlo, a ver Es cuando no parte de la propia red, sino como que. No sé cómo decirlo esto, esto es para revisar todo, EH, vive ofchange y al final se basa en en garantías al respecto, hablo algo en ethereum practical introduction . 
+También, evidentemente, el token se ha clasificado como fungible o no fungible. Ta o ambos, bueno, en realidad ambos es bueno. Ambos es cuando el propio. El propio RC conviven a más formas. Claro, también hay token solvo sbt. Fraccionales de NFT Tecreto en híbrido como hemos mencionado. Bueno 
+O también como anexo el toque es interesante hablar, no como las Se sí de PC. Y como algunos llaman las PDBC que serían como las CDBC privadas que sería que sería sobre todo, no sé el USDT Que sería un poco la más popular la elegida y luego USDC que sería la No sé, sería la más la mejor regulada. La candidata. Luego hay que hablar que el ecosistema hacía no se está parando, es decir, el ISO 20022. Y la implantación de Del nuevo sistema es es suif A ver, hace prever que Que la integración toquen Quizá de plataformas como ethereum o XRP. ¿Cuál mundo Fiat? N no es una fantasía 
+
+También el token se suele hablar un poco para un poco de de detalle indicado También es puede cuando se se dice que es que que ese protocinizar, claro, incluso entre redes, tienes las establecoins, tiene los un wrapped tokens. 
+
+Es un poco alistamos las principales quitomonedas, pero bueno, a ver. Temas bitcoin, que es una commodity y reserva de valor, tenemos la actualidad de Del ordenador mundial de Celium Tenemos toques de gobernanza, tenemos BB coins Tenemos arte digital YNFT tenemos hemos dicho las tokenización con anclaje de deuda, con la estable coin. Tenemos la XRPYY el sistema tras of tast fronterizo. Tenemos privacidad con monero y zchash
+
+Claro, entonces también sirve como captura de valor y lanzamiento, que es un poco lo que se diseña con el famoso tokenomic. El ecosistema Inicio con a chicos, luego con los ICOs con las IDOs, Evoluciona con sistemas más fair launch Pero todo esto es está dentro del área de de financiación, quiero decir, hay una gran relación entre entre el token y la financiación, pero aquí no vamos a entrar en detalle, obviamente. 
+
+/todo: registros curados?
+
 ## Regulación
 
 [//todo: cómo se clasifica un token ante la ley, como utility token o security token; es lo que mira un regulador]
@@ -45,3 +58,7 @@ Por eso, para ser prácticos, va a ser casi imposible describir todos los concep
 ## DeFi
 
 [//todo: el vocabulario propio de los servicios financieros que funcionan con smart contracts, como pool de liquidez, liquidity mining, yield farming o préstamos]
+
+## Los agentes
+
+
