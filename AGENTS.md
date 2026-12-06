@@ -12,6 +12,11 @@
 - Siempre tienes acceso completo a la carpeta de skills ".claude"
 - Si falta información, pregunta. Nunca la busques.
 
+## Edición de ficheros
+
+- Edita los documentos solo con la herramienta de edición, para que el usuario vea y apruebe cada cambio.
+- Nunca uses comandos externos (Python, sed, scripts...) para modificar un documento, y menos el que el usuario tiene abierto.
+
 ## Documentación en Markdown
 
 Normas para cualquier fichero `.md` de documentación del proyecto.
