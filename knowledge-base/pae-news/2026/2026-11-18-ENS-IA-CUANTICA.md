@@ -1,0 +1,15 @@
+# ccn-cert.cni.es
+
+Noticia: <https://administracionelectronica.gob.es/actualidad/noticias/2026/noviembre/Dos-nuevas-guias-IA-ofensiva-amenaza-cuantica>
+
+El [Centro Criptológico Nacional (CCN)](https://www.ccn.cni.es/) del [Centro Nacional de Inteligencia](https://www.cni.es/) ha [publicado](https://www.ccn-cert.cni.es/es/seguridad-al-dia/actualidad-ccn/13208-dos-nuevas-guias-que-refuerzan-la-aplicacion-del-ens-frente-a-la-ia-ofensiva-y-la-amenaza-cuantica.html) dos nuevas guías de la serie 800 que dan a las entidades sujetas al Esquema Nacional de Seguridad (ENS) criterios para reforzar la protección de sus sistemas frente a la inteligencia artificial usada con fines ofensivos y frente a los avances de la computación cuántica: la [CCN-STIC 861, Criterios de aplicabilidad del ENS frente a la IA ofensiva](https://www.ccn-cert.cni.es/es/800-guia-esquema-nacional-de-seguridad/7531-ccn-stic-861-criterios-de-aplicabilidad-de-las-medidas-del-ens-frente-a-la-ia-ofensiva/file.html), y la [CCN-STIC 862, Criterios de aplicabilidad de las medidas del ENS frente a la amenaza cuántica](https://www.ccn-cert.cni.es/es/800-guia-esquema-nacional-de-seguridad/7532-ccn-stic-862-criterios-de-aplicabilidad-de-las-medidas-del-ens-ante-la-amenaza-cuantica/file.html).
+
+Ambas abordan los riesgos con un enfoque práctico, proporcionado y basado en el análisis de riesgos, y parten de la idea de que el ENS es un marco válido para estos desafíos adaptando y reforzando las medidas existentes. Ninguna modifica el catálogo de medidas ni su régimen de exigibilidad: facilitan su aplicación teniendo en cuenta la evolución de las amenazas.
+
+La guía 861 considera que la IA ofensiva no es tanto una amenaza nueva como un multiplicador de capacidades y actores, que aumenta la velocidad, la escala, la personalización y la autonomía de técnicas ya conocidas, como el phishing, la explotación de vulnerabilidades o la generación de código dañino. Toma como referencia el informe de buenas prácticas [CCN-CERT BP/36](https://www.ccn-cert.cni.es/es/informes/informes-de-buenas-practicas-bp/7469-ccn-cert-bp-36-buenas-practicas-ia-ofensiva/file.html), concreta criterios verificables para 25 medidas del anexo II del ENS e incluye una matriz que relaciona 11 escenarios de riesgo con las medidas correspondientes.
+
+La guía 862 trata el riesgo de que la computación cuántica comprometa los mecanismos criptográficos que hoy protegen comunicaciones, transacciones y sistemas. Fija criterios para aplicar y adaptar las medidas del ENS mediante la preparación, planificación, ejecución y supervisión de la transición postcuántica, de forma homogénea, proporcionada, verificable y basada en el riesgo. Incluye criterios específicos para 26 medidas del anexo II, una matriz de 11 escenarios de riesgo y un procedimiento de priorización en cinco pasos.
+
+En una frase: el CCN publica las guías CCN-STIC 861 y 862, que concretan cómo aplicar las medidas del ENS frente a la IA ofensiva y frente a la amenaza cuántica sin cambiar el catálogo de medidas.
+
+---
