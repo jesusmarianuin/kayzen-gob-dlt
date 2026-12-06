@@ -29,6 +29,22 @@ git push
 
 Esto es importante: añadir el submodule no basta, hay que hacer commit para que quede registrado.
 
+## 3. Excluir el submodule de la vigilancia de VSCode
+
+VSCode vigila los ficheros del workspace para enterarse de los cambios que se hacen fuera del editor, por ejemplo cuando un agente de IA modifica un documento. En Linux esa vigilancia tiene un límite de ficheros, y cada submodule suma muchos. Cuando se alcanza el límite, los documentos abiertos dejan de actualizarse solos y hay que cerrarlos y volver a abrirlos para ver los cambios.
+
+Para evitarlo, añade la carpeta del submodule a `files.watcherExclude` en `.vscode/settings.json`:
+
+```json
+"files.watcherExclude": {
+  "knowledge-base/isbe/nombre-repo/**": true
+}
+```
+
+Si la carpeta que lo contiene ya está excluida con un patrón como `knowledge-base/isbe/*/**`, el submodule nuevo queda cubierto y no hace falta añadir nada. Ese patrón excluye todas las subcarpetas, pero sigue vigilando los ficheros que están sueltos en `knowledge-base/isbe`.
+
+Después, recarga la ventana con el comando "Developer: Reload Window" para que VSCode aplique el cambio.
+
 ## Clonar un repo que ya tiene submodules
 
 Para quien clone tu repo después (o tú mismo en otro PC):
