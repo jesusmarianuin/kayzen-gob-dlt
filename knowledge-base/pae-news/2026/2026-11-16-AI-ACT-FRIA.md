@@ -1,0 +1,13 @@
+# digital-strategy.ec.europa.eu
+
+Noticia: <https://administracionelectronica.gob.es/actualidad/noticias/2026/noviembre/La-CE-comentarios-borrador-impacto-derechos-fundamentales-Ley-IA>
+
+La Comisión Europea [solicita comentarios](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act) sobre el borrador de la plantilla de un cuestionario destinado a facilitar a determinados responsables del despliegue de sistemas de IA de alto riesgo el cumplimiento de la obligación de elaborar una evaluación del impacto en los derechos fundamentales, prevista en el artículo 27 de la Ley de IA. Esta evaluación la deben realizar ciertos implementadores de los sistemas enumerados en el Anexo III, antes de poner en marcha el sistema, y debe actualizarse si cambia alguno de los elementos del apartado 1. La obligación será exigible a partir del 2 de diciembre de 2027.
+
+El borrador va acompañado de un aviso explicativo, también preliminar, que orienta sobre qué implementadores deben hacer la evaluación, cuándo hacerla y cómo se relaciona esta obligación con las del proveedor del sistema de IA de alto riesgo. La plantilla la ha elaborado la Oficina de IA, conforme al artículo 27(5), con la colaboración de la Agencia de los Derechos Fundamentales de la UE (FRA). Sigue la estructura del artículo 27(1) y plantea preguntas para guiar la evaluación y simplificar el cumplimiento. Una vez aprobada, los operadores deberán usarla y notificar los resultados a la autoridad de vigilancia del mercado (artículo 27(3)), y se ofrecerá como herramienta automatizada en la Plataforma Única de Información de la Ley de IA.
+
+El borrador está [abierto a comentarios del público](https://ec.europa.eu/eusurvey/runner/FRIAconsultation) hasta el 15 de enero de 2027. Además, la Oficina de IA abre una convocatoria para implementadores sujetos al artículo 27 que quieran probar la plantilla con uno de sus propios sistemas; pueden [manifestar su interés](https://ec.europa.eu/eusurvey/runner/draftFRIAtesting) antes del 4 de diciembre de 2026. Si hay muchas solicitudes, la Oficina seleccionará los casos buscando una representación equilibrada de áreas y casos de uso, tipos y tamaños de implementadores y Estados miembros. Los participantes contarán con una sesión introductoria, respuesta a sus dudas y una sesión final de análisis. La participación es voluntaria y no altera las obligaciones de la Ley de IA.
+
+En una frase: la Comisión Europea somete a consulta, hasta el 15 de enero de 2027, el borrador de plantilla para la evaluación de impacto en derechos fundamentales del artículo 27 de la Ley de IA y busca implementadores que la prueben.
+
+---
